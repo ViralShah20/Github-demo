@@ -1,4 +1,5 @@
 # Github-demo
+
 learning git repository
-<br>
-Author  = Viral Shah
+
+Author  = Viral Shah(Owner)
